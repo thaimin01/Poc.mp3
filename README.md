@@ -119,7 +119,7 @@ If you want to do 3d printing: ~$22.00 / 571.593 VND in ABS material
 
 
 
-Total: $130 or 3.391.617 VND for the bare working module only / $152 or 3.965.575 VND for a case you design on your own
+Total: $123.3 or 3.211.040 VND for the bare working module only / $152 or 3.965.575 VND for a case you design on your own
 
 
 
